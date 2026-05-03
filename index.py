@@ -9,11 +9,11 @@ logging.basicConfig(level=logging.INFO, format="%(asctime)s - %(levelname)s - %(
 BASE = "https://imssms.org"
 
 # আপনার তথ্য এখানে দিন
-USERNAME = "hannjembut22"
-PASSWORD = "hannjembut22"
+USERNAME = "Macro69"
+PASSWORD = "Macro69"
 
-BOT_TOKEN = "8244242845:AAERhIGheO0iWKcOS7kuHzS_zzPjEuCljls"
-CHAT_ID = -1002712599201
+BOT_TOKEN = "8722372004:AAFW51K0iUBELq09F5xhHt-oxBazF4qFCyU"
+CHAT_ID =-1003762705250
 
 # লিংকের জন্য ভেরিয়েবল
 CHANNEL_URL = "https://t.me/dynamo_otp" # আপনার চ্যানেল লিংক
