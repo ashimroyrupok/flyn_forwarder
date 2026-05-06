@@ -1,0 +1,39 @@
+2026-05-06 21:38:29 - __main__ - INFO - index.py:630 - 🚀 Starting DYNAMO-Wolf OTP Monitor
+2026-05-06 21:38:29 - __main__ - INFO - index.py:631 - 📍 Target: http://91.232.105.47/ints
+2026-05-06 21:38:29 - __main__ - INFO - index.py:632 - 👤 User: Ashim123
+2026-05-06 21:38:29 - __main__ - INFO - index.py:642 - Establishing session...
+2026-05-06 21:38:29 - __main__ - INFO - index.py:417 - Attempting login to IMS panel...
+2026-05-06 21:38:30 - __main__ - INFO - index.py:435 - Captcha solved: 13
+2026-05-06 21:38:31 - __main__ - INFO - index.py:462 - ✅ Login successful
+2026-05-06 21:38:35 - __main__ - INFO - index.py:619 - New OTP from 245969686124 - Service: Instagram
+2026-05-06 21:38:36 - __main__ - INFO - index.py:379 - ✅ OTP sent for 245****6124 - Service: Instagram
+2026-05-06 21:38:36 - __main__ - INFO - index.py:672 - Successfully processed 1 new OTPs
+2026-05-06 21:38:48 - __main__ - INFO - index.py:576 - Received signal 2, shutting down...
+2026-05-06 21:38:50 - __main__ - INFO - index.py:576 - Received signal 2, shutting down...
+2026-05-06 21:38:51 - __main__ - INFO - index.py:576 - Received signal 2, shutting down...
+2026-05-06 21:38:53 - __main__ - INFO - index.py:692 - OTP Monitor stopped
+2026-05-06 21:39:59 - __main__ - INFO - index.py:630 - 🚀 Starting DYNAMO-Wolf OTP Monitor
+2026-05-06 21:39:59 - __main__ - INFO - index.py:631 - 📍 Target: http://91.232.105.47/ints
+2026-05-06 21:39:59 - __main__ - INFO - index.py:632 - 👤 User: Ashim123
+2026-05-06 21:39:59 - __main__ - INFO - index.py:642 - Establishing session...
+2026-05-06 21:39:59 - __main__ - INFO - index.py:417 - Attempting login to IMS panel...
+2026-05-06 21:40:00 - __main__ - INFO - index.py:435 - Captcha solved: 1
+2026-05-06 21:40:02 - __main__ - INFO - index.py:462 - ✅ Login successful
+2026-05-06 21:40:05 - __main__ - INFO - index.py:619 - New OTP from 245969686124 - Service: Instagram
+2026-05-06 21:40:06 - __main__ - INFO - index.py:379 - ✅ OTP sent for 24596****6124 - Service: Instagram
+2026-05-06 21:40:06 - __main__ - INFO - index.py:672 - Successfully processed 1 new OTPs
+2026-05-06 21:40:20 - __main__ - INFO - index.py:576 - Received signal 2, shutting down...
+2026-05-06 21:40:22 - __main__ - INFO - index.py:576 - Received signal 2, shutting down...
+2026-05-06 21:40:23 - __main__ - INFO - index.py:692 - OTP Monitor stopped
+2026-05-06 21:41:04 - __main__ - INFO - index.py:630 - 🚀 Starting DYNAMO-Wolf OTP Monitor
+2026-05-06 21:41:04 - __main__ - INFO - index.py:631 - 📍 Target: http://91.232.105.47/ints
+2026-05-06 21:41:04 - __main__ - INFO - index.py:632 - 👤 User: Ashim123
+2026-05-06 21:41:04 - __main__ - INFO - index.py:642 - Establishing session...
+2026-05-06 21:41:04 - __main__ - INFO - index.py:417 - Attempting login to IMS panel...
+2026-05-06 21:41:05 - __main__ - INFO - index.py:435 - Captcha solved: 4
+2026-05-06 21:41:07 - __main__ - INFO - index.py:462 - ✅ Login successful
+2026-05-06 21:41:10 - __main__ - INFO - index.py:619 - New OTP from 245969686124 - Service: Instagram
+2026-05-06 21:41:11 - __main__ - INFO - index.py:379 - ✅ OTP sent for 24596***6124 - Service: Instagram
+2026-05-06 21:41:11 - __main__ - INFO - index.py:672 - Successfully processed 1 new OTPs
+2026-05-06 21:47:07 - __main__ - INFO - index.py:576 - Received signal 2, shutting down...
+2026-05-06 21:47:10 - __main__ - INFO - index.py:692 - OTP Monitor stopped
